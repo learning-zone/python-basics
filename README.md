@@ -8974,6 +8974,12 @@ We can also use the function randint(). It takes two arguments to indicate a ran
 
 2
 
+Try the number guessing game, which uses `randint()` and gives you five attempts.
+
+Run it now, within your browser:
+
+[![Run now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/learning-zone/python-basics?entrypoint=programs/mysti_guess.py)
+
 <div align="right">
     <b><a href="#table-of-contents">↥ back to top</a></b>
 </div>
